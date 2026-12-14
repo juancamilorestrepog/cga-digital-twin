@@ -3,7 +3,7 @@ import {buildPresentationPages,hefestoPillars,type PresentationPage} from './pre
 import type {Scenario} from './domain.ts';
 export const PRESENTATION_PDF_FILENAME='CGA-Hefesto-Digital-Twin-360-Presentacion.pdf';
 const W=960,H=540,M=48;
-const C={background:'#f4f0e9',surface:'#fffdf9',ink:'#292724',muted:'#59554e',accent:'#98502d',border:'#d7cdbf'};
+const C={background:'#f3f5f6',surface:'#ffffff',ink:'#252e2a',muted:'#53625b',accent:'#16703b',border:'#d2dcda'};
 export type PdfTextLayout={page:number;kind:string;x:number;y:number;width:number;height:number;size:number;lines:number};
 const clean=(s:string)=>s.normalize('NFC').replace(/[\u2010-\u2015]/g,'-').replace(/\u2026/g,'...').replace(/[\u2018\u2019]/g,"'").replace(/[\u201c\u201d]/g,'"');
 export function createPresentationPdf(s:Scenario,logo:Uint8Array,date=new Date()){
