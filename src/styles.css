@@ -32,3 +32,6 @@
 
 /* Prueba visual PowerShell; versión negra recuperable en 79c9eab. */
 .device-node{background:#092e60;border-color:#6b8eb8}.device-node.target{background:#153c68;border-color:#c2d440;border-left-color:#c2d440}.device-node .device-icon{background:#173d68;border-color:#6b8eb8;color:#d0df63}.device-node .node-state{color:#c3d2e9}.device-node .badge{background:#173d68;color:#edf3ff;border-color:#6b8eb8}.graph-canvas{background:#012456}.graph-toolbar{background:#031c42}.graph-footer{background:#031c42}.react-flow__minimap{background:#062858!important}.react-flow__attribution{background:#062858!important;color:#c3d2e9!important}.identity-node .device-icon{background:#173d68;border-color:#6b8eb8}.storage-chain>div{background:#062858;border-color:#47678b;color:#d9e7f5}
+
+/* El lienzo interno de React Flow utiliza el mismo azul que la consola. */
+.graph-canvas .react-flow,.graph-canvas .react-flow__background{background-color:#012456!important;--xy-background-color:#012456;--xy-background-color-default:#012456}
